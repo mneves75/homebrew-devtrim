@@ -6,8 +6,8 @@
 class Devtrim < Formula
   desc "Developer-machine disk hygiene for macOS: measure, classify, trim - safely"
   homepage "https://mneves75.github.io/devtrim/"
-  url "https://github.com/mneves75/devtrim/releases/download/v0.27.1/devtrim-0.27.1-macos-arm64.zip"
-  sha256 "d7a3d2b998fdfff72975cb52215fc2d0e0052ed85b1a2d06d5bf495510d9e459"
+  url "https://github.com/mneves75/devtrim/releases/download/v0.27.2/devtrim-0.27.2-macos-arm64.zip"
+  sha256 "3cc13f7d0e417ccd95131729cec1190152c88a8b8364718c461bb9bcb6a7fb69"
   license "Apache-2.0"
 
   depends_on arch: :arm64
